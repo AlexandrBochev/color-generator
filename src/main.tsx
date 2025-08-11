@@ -1,0 +1,7 @@
+import ReactDOM from "react-dom/client";
+import 'react-toastify/dist/ReactToastify.css';
+import { App } from "./App";
+import "./index.css";
+
+const rootElement = document.getElementById("root");
+if (rootElement) ReactDOM.createRoot(rootElement).render(<App />);
